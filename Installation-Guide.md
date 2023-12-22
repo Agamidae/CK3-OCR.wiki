@@ -10,7 +10,7 @@ Place OCR-Support folder and OCR-Support.mod to Documents\Paradox Interactive\Cr
 Create mod folder if it doesn't exist.<br>
 Place pdx_settings.txt in the folder above it: Documents\Paradox Interactive\Crusader Kings III<br>
 This will ensure good settings for the mod.<br>
-When the mod updates, you don't need to copy pdx_settings again.
+When the mod updates, you won't need to copy pdx_settings again.
 </p>
 
 <h1>Enable the mod</h1>
