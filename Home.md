@@ -1,3 +1,4 @@
+# Installation guide
 <h1>Subscribe to the mod on Steam or download from Drive</h1>
 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2848213069">Steam Workshop</a><br>
 <a href="https://drive.google.com/file/d/1sjD179jgxnDpI6sRNO84-4RAbaQ3WSoM/view?usp=sharing">Google Drive</a><br>
