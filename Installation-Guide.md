@@ -2,7 +2,7 @@
 <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2848213069">Steam Workshop</a><br>
 <a href="https://drive.google.com/file/d/1sjD179jgxnDpI6sRNO84-4RAbaQ3WSoM/view?usp=sharing">Google Drive</a><br>
 <br>
-This repository is primarily for backup and includes extra files you won't need.<br>
+For now, this repository is primarily for backup and includes extra files you won't need.<br>
 
 <h1>If not using Steam, copy mod files</h1>
 <p>
