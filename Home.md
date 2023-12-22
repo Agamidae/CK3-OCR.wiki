@@ -48,7 +48,7 @@ This will ensure good settings for the mod. When the mod updates, you won't need
 <p>There are two methods to enable the mod and launch the game:</p>
 
 <h2>If you downloaded manually and have access to game files</h2>
-<p>Copy dlc_load.json to Documents\Paradox Interactive\Crusader Kings III<br>
+<p>Copy dlc_load.json, included in your download, to Documents\Paradox Interactive\Crusader Kings III<br>
 Then launch the game using ck3.exe file in the game directory, binaries folder.</p>
 This way we bypass the launcher, which otherwise can be a hassle.
 
