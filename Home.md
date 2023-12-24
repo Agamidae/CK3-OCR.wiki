@@ -1,6 +1,6 @@
 # Welcome
 
-OCR Support is a mod for Crusader Kings 3, a grand strategy game, to be played with a screen reader, like NVDA.
+OCR Support is a mod for Crusader Kings 3 to be played with a screen reader, like NVDA.
 
 Yes, this works with OCR, it's not a full screen reader support.
 
@@ -12,7 +12,7 @@ The game is fully accessible, with all DLCs, and can be played with sighted peop
 
 # The game
 
-Crusader kings is a real-time but pausable strategy game set in the Middle Ages, from 867 to 1456 AD.
+Crusader kings is a real-time but pausable grand strategy game set in the Middle Ages, from 867 to 1456 AD.
 
 There are thousands of playable characters, from Iceland to India. They will fall in love and murder each other, create heresies and, of course, fight in wars and crusades.
 
