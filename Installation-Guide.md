@@ -20,7 +20,7 @@ When the mod updates, you won't need to copy pdx_settings again.
 
 [Autohotkey downloads](https://github.com/Agamidae/CK3-Autohotkey/releases).
 
-This adds more hotkeys for the game, primarily we need it to dismiss tooltips in the game. But it also speeds up OCR interactions.
+This adds more hotkeys for the game, primarily we need it to dismiss tooltips. But it also speeds up OCR interactions.
 
 There are multiple files in the zip folder. You'll only need one.
 
