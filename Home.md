@@ -20,17 +20,17 @@ When the mod updates, you won't need to copy pdx_settings again.
 
 [Autohotkey downloads](https://github.com/Agamidae/CK3-Autohotkey/releases).
 
-We need it to dismiss tooltips in the game. Plus it speeds up OCR interactions.
+This adds more hotkeys for the game, primarily we need it to dismiss tooltips in the game. But it also speeds up OCR interactions.
 
 There are multiple files in the zip folder. You'll only need one.
 
 Choose Autohotkey.exe if you have a standard English layout keyboard. Run the file while playing CK3, it will only be active in it.
 
-If you have a Spanish keyboard where slash isn't near Enter, use Spanish Autohotkey instead.
+If you have a Spanish-style keyboard where slash isn't near Enter, use Spanish Autohotkey instead.
 
 If you are already using Autohotkey, feel free to use and customize the ahk scripts.
 
-You can move the files wherever is more convenient for you.
+You can move the chosen file wherever is more convenient for you.
 
 ## Git
 
