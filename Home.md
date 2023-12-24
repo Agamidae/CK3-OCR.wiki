@@ -6,6 +6,8 @@ Yes, this works with OCR, it's not a full screen reader support.
 
 However, it is reliable, and the mod provides a lot of hotkeys, plus Autohotkey helps us speed up OCR interactions.
 
+The game is fully accessible, with all DLCs, and can be played with sighted people in multiplayer.
+
 [Go to Installation Guide](https://github.com/Agamidae/CK3-OCR/wiki/Installation-Guide) for mod download links and installation steps.
 
 # The game
