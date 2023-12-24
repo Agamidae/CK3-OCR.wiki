@@ -1,4 +1,3 @@
-# Installation guide
 # Downloads
 You will need to download the mod and autohotkey.
 
