@@ -86,3 +86,43 @@ First, check if you have link Playsets between DLC and All Installed Mods.
 1. Click Add more Mods, choose Select all, then click Add 1 to playset.
 1. Return to Home, scroll down to playset and select your new playset in the combo box.
 1. Then hit Play.
+
+# Play the game
+
+Remember to run Autotohkey while playing the game!
+
+The game may take a few minutes to load, especially on your first launch. The loading screen will say the mod version and have a loading tip.
+
+Eventually you will hear a sound when the main menu opens.
+
+Start a new game and play through the tutorial. It is updated for the mod and will explain important basics.
+
+Be aware that this is a complex game and takes a while to learn. You can still have fun, while learning, so don't be discouraged.
+
+And ask any questions you have on discord, people will be happy to help:
+
+[Accessible Crusades discord](https://discord.com/invite/86cyvpTR)
+
+## OCR hotkeys
+
+Press NVDA R to scan the screen with OCR.
+
+When you hear "Result document", OCR is done.
+
+Use arrow keys or the numpad to navigate the results. You can read all with NVDA numpad plus or NVDA down arrow.
+
+Space or Enter can select the focused object. However, these hotkeys might bug out and stop moving the cursor.
+
+To move the cursor manually, press NVDA divide or NVDA shift m.
+
+To click, Divide or NVDA left square bracket.
+
+Then exit OCR results with Escape and scan again.
+
+This can be sped up with Autohotkey.
+
+Pressing slash moves the mouse, clicks, exits results and scans again, all in one key.
+
+In addition it moves the cursor away to avoid tooltips.
+
+You will learn Autohotkey keys in the game.
