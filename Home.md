@@ -10,6 +10,8 @@ The game is fully accessible, with all DLCs, and can be played with sighted peop
 
 [Go to Installation Guide](https://github.com/Agamidae/CK3-OCR/wiki/Installation-Guide) for mod download links and installation steps.
 
+[Join the discord](https://discord.com/invite/86cyvpTR) to ask any questions.
+
 # The game
 
 Crusader kings is a real-time but pausable grand strategy game set in the Middle Ages, from 867 to 1456 AD.
