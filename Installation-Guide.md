@@ -88,7 +88,7 @@ First, check if you have link Playsets between DLC and All Installed Mods.
 
 # Play the game
 
-Remember to run Autotohkey while playing the game!
+Remember to run Autohotkey while playing the game!
 
 The game may take a few minutes to load, especially on your first launch. The loading screen will say the mod version and have a loading tip.
 
