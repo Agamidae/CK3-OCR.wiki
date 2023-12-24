@@ -18,15 +18,19 @@ When the mod updates, you won't need to copy pdx_settings again.
 
 ## Autohotkey
 
-[Autohotkey download](https://drive.google.com/file/d/14Ym7rWBlNQLbCX7c_a-f_3Wrndl1KFu0). We need it to dismiss tooltips in the game. Plus it speeds up OCR interactions.
+[Autohotkey downloads](https://github.com/Agamidae/CK3-Autohotkey/releases).
 
-[Autohotkey for Spanish keyboards](https://drive.google.com/file/d/1zUNTv8xjhpLL12a4-wZ_D3w6Ai0sQTh4/view?usp=sharing). Use this version if you don't have slash key near Enter. it uses dash and dot for click and right-click.
+We need it to dismiss tooltips in the game. Plus it speeds up OCR interactions.
 
-If you already use Autohotkey, you can download the scripts separately:
+There are multiple files in the zip folder. You'll only need one.
 
-[Autohotkey script](https://drive.google.com/file/d/0B3vYWplGKYJAd3ZDdFhVX2dBVXc/view?usp=share_link&resourcekey=0-_Nr25ZBrm2mqXeVvKM902w)
+Choose Autohotkey.exe if you have a standard English layout keyboard. Run the file while playing CK3, it will only be active in it.
 
-[Spanish Autohotkey script](https://drive.google.com/file/d/1X6ZPBcNv7IQi5eOnYrlQAFTe7iEbaTF3/view?usp=sharing)
+If you have a Spanish keyboard where slash isn't near Enter, use Spanish Autohotkey instead.
+
+If you are already using Autohotkey, feel free to use and customize the ahk scripts.
+
+You can move the files wherever is more convenient for you.
 
 ## Git
 
