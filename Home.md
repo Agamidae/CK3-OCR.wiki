@@ -44,4 +44,4 @@ Or, if it doesn't work, through Easystuff (requires to log in with a google acco
 
 https://appstart.easystaff.io/easylancer/agami
 
-Shoutouts for continuous support to ohylli, zkline and Lord Luceus. You have my gratitude.
+Shout-outs for continuous support to ohylli, zkline and Lord Luceus. You have my gratitude.
