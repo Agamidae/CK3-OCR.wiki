@@ -31,3 +31,15 @@ The game is available on Steam and Gamepass, but we recommend Steam. There are m
 [CK3 on Gamepass](https://www.xbox.com/en-US/games/store/crusader-kings-iii/9n7gg222gtth)
 
 The game is available on consoles, but without access to mods, so we cannot use it there.
+
+# Support development
+
+The mod is developed by one person and it's taken a year and a half so far.
+
+If you enjoy it, consider making a donation through ko-fi:
+
+https://ko-fi.com/agami
+
+Or, if it doesn't work, through Easystuff (requires to log in with a google account)
+
+https://appstart.easystaff.io/easylancer/agami
