@@ -12,6 +12,8 @@ The game is fully accessible, with all DLCs, and can be played with sighted peop
 
 [Join the discord](https://discord.com/invite/86cyvpTR) to ask any questions.
 
+Note, the mod only officially supports English.
+
 # The game
 
 Crusader kings is a real-time but pausable grand strategy game set in the Middle Ages, from 867 to 1456 AD.
