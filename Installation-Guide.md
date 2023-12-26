@@ -7,6 +7,8 @@ You will need to download the mod and autohotkey.
 
 [Google Drive download](https://drive.google.com/file/d/1sjD179jgxnDpI6sRNO84-4RAbaQ3WSoM/view?usp=sharing). Use if you own the game on Gamepass or another platform. Will need to re-download with every update.
 
+[Download from Github](https://github.com/Agamidae/CK3-OCR/releases). Pick source code (zip).
+
 To ensure the mod works well with the game, we have a premade settings file. It's included in the drive download.
 
 If using Steam, download [pdx_settings here](https://drive.google.com/file/d/12iQnGop10WnQldt74RayC6u7zDPVxllG/view?usp=sharing). 
@@ -35,7 +37,7 @@ You can move the chosen file wherever is more convenient for you.
 
 You may also clone this repository, if you're familiar with git, to Documents\Paradox Interactive\Crusader Kings III\mod and use the default CK3-OCR name for the new folder.
 
-Then copy OCR-Support.mod to the \mod folder. It links to CK3-OCR/OCR-Support, so if you rename the folder, change the path in this file too.
+Then copy OCR-Support Git version.mod to the \mod folder. It links to CK3-OCR/OCR-Support, so if you rename the folder, change the path in this file too. You'll only need to copy it once.
 
 This will make it easier to update the mod. The repo includes settings and Autohotkey.
 
@@ -48,7 +50,7 @@ Create mod folder if it doesn't exist.
 
 Place pdx_settings.txt in the folder above it: Documents\Paradox Interactive\Crusader Kings III
 
-This will ensure good settings for the mod. When the mod updates, you won't need to copy pdx_settings again.
+This will ensure good settings for the mod. When the mod updates, you won't need to copy .mod file or pdx_settings again, only the mod folder.
 
 
 # Enable the mod
