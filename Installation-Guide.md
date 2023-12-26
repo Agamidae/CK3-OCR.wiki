@@ -9,7 +9,7 @@ You will need to download the mod and autohotkey.
 
 [Download from Github](https://github.com/Agamidae/CK3-OCR/releases). Pick source code (zip).
 
-To ensure the mod works well with the game, we have a premade settings file. It's included in the drive download.
+To ensure the mod works well with the game, we have a premade settings file. It's included in the drive and github download.
 
 If using Steam, download [pdx_settings here](https://drive.google.com/file/d/12iQnGop10WnQldt74RayC6u7zDPVxllG/view?usp=sharing). 
 
