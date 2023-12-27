@@ -9,13 +9,19 @@ You will need to download the mod and autohotkey.
 
 [Download from Github](https://github.com/Agamidae/CK3-OCR/releases). To navigate quickly, press H to go to the latest release, L to its list of files. Download Source code (zip).
 
-To ensure the mod works well with the game, we have a premade settings file. It's included in the drive and github download.
+## Settings
+
+To ensure NVDA works well with the game, we have a premade settings file. It's included in the drive and github download.
 
 If using Steam, download [pdx_settings here](https://drive.google.com/file/d/12iQnGop10WnQldt74RayC6u7zDPVxllG/view?usp=sharing). 
 
 Place pdx_settings file in Documents\Paradox Interactive\Crusader Kings III
 
 When the mod updates, you won't need to copy pdx_settings again.
+
+What it does:
+1. resets UI scaling to 100%. By default the game might make the interface too small.
+1. lowers all graphical settings to improve performance.
 
 ## Autohotkey
 
