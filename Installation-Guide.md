@@ -7,7 +7,7 @@ You will need to download the mod and autohotkey.
 
 [Google Drive download](https://drive.google.com/file/d/1sjD179jgxnDpI6sRNO84-4RAbaQ3WSoM/view?usp=sharing). Use if you own the game on Gamepass or another platform. Will need to re-download with every update.
 
-[Download from Github](https://github.com/Agamidae/CK3-OCR/releases). Pick source code (zip).
+[Download from Github](https://github.com/Agamidae/CK3-OCR/releases). To navigate quickly, press H to go to the latest release, L to its list of files. Download Source code (zip).
 
 To ensure the mod works well with the game, we have a premade settings file. It's included in the drive and github download.
 
