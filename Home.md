@@ -59,3 +59,5 @@ https://ko-fi.com/agami
 Shout-outs for continuous support to ohylli, zkline and Lord Luceus. You have my gratitude.
 
 If you're a modder and wish to join, DM me on discord.
+
+A special thank you to Tobbzn for the old distance calculation script. It's deprecated now but was crucial before T&T.
