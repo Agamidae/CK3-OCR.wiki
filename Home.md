@@ -38,12 +38,24 @@ The game is available on Steam and Gamepass, but we recommend Steam. There are m
 
 The game is available on consoles, but without access to mods, so we cannot use it there.
 
+# Roadmap
+
+I will continue to improve and optimize the mod.
+
+The next big goal is making a compatch with A Game of Thrones mod. That mod itself is still in development, but it has all of Westeros, in a lot of detail.
+
+If I have time to work on it regularly, I'll add support for other big mods as well, like Lord of the Rings.
+
+Later I'll try to set it up for translations to other languages. But it'll take a while.
+
 # Support development
 
-The mod is developed by one person and it's taken a year and a half so far.
+The mod has been developed by one person and it's taken a year and a half so far.
 
 If you enjoy it, consider making a donation through ko-fi:
 
 https://ko-fi.com/agami
 
 Shout-outs for continuous support to ohylli, zkline and Lord Luceus. You have my gratitude.
+
+If you're a modder and wish to join, DM me on discord.
