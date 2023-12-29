@@ -50,7 +50,7 @@ Later I'll try to set it up for translations to other languages. But it'll take 
 
 # Support development
 
-The mod has been developed by one person and it's taken a year and a half so far.
+I've been working on the mod by myself and it's taken a year and a half so far.
 
 If you enjoy it, consider making a donation through ko-fi:
 
