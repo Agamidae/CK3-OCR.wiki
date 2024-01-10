@@ -58,6 +58,9 @@ Place pdx_settings.txt in the folder above it: Documents\Paradox Interactive\Cru
 
 This will ensure good settings for the mod. When the mod updates, you won't need to copy .mod file or pdx_settings again, only the mod folder.
 
+Note, there should be no cyrillic characters in the path of your Documents folder, otherwise the game won't read the mod. Currently unclear if other languages cause the same issue.
+
+You can tell the game to use a different folder. Open Crusader Kings III\launcher\launcher-settings.json file with a notepad and change the gameDataPath line.
 
 # Enable the mod
 
