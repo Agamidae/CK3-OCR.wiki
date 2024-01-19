@@ -4,7 +4,8 @@ It has a built-in tutorial which will explain the basics, including hotkeys.
 
 You can watch Shane play through it in the following videos:
 
-[Part 1 of the in-game tutorial](https://youtu.be/sOoo-G36gFs)
+[Part 1 of the tutorial](https://youtu.be/sOoo-G36gFs)
+[Part 2](https://www.youtube.com/watch?v=n3Z27S1BIkA)
 
 There is also a well written guide explaining the game in general:
 
