@@ -42,11 +42,9 @@ The game is available on consoles, but without access to mods, so we cannot use 
 
 I will continue to improve and optimize the mod.
 
-The next big goal is making a compatch with A Game of Thrones mod. That mod itself is still in development, but it has all of Westeros, in a lot of detail.
+If I have time to work on it regularly, I'll add support for other big mods, like AGOT and LOTR.
 
-If I have time to work on it regularly, I'll add support for other big mods as well, like Lord of the Rings.
-
-Later I'll try to set it up for translations to other languages. But it'll take a while.
+Later I'll try to set it up for translations to other languages.
 
 # Support development
 
