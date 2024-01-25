@@ -16,7 +16,7 @@ The game is fully accessible, with all DLCs, and can be played with sighted peop
 
 [Join the discord](https://discord.com/invite/86cyvpTR) to ask any questions.
 
-Note, the mod only officially supports English.
+Note, the mod itself is English. You can try to use the game in your own language, make sure to set NVDA's OCR language to it too.
 
 # The game
 
