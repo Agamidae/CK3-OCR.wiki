@@ -24,7 +24,7 @@ Crusader kings is a real-time but pausable grand strategy game set in the Middle
 
 There are thousands of playable characters, from Iceland to India. They will fall in love and murder each other, create heresies and, of course, fight in wars and crusades.
 
-But characters and their stories are the primary focus of the game, not strictly warfare. You will raise and protect your dynasty and continue playing as your children after you die, either from old age, or more likely, from battle wounds or poisoned wine.
+Characters and their stories are the primary focus of the game, not strictly warfare. You will raise and protect your dynasty and continue playing as your children after you die, either from old age, or more likely, from battle wounds or poisoned wine.
 
 Think of this as a Game of Thrones, just without dragons. Speaking of, you can play the [AGOT mod in CK3!](https://github.com/Agamidae/OCR-AGOT/wiki)
 
