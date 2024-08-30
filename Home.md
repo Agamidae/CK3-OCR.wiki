@@ -14,7 +14,7 @@ The game is fully accessible, with all DLCs, and can be played with sighted peop
 
 [Go to Installation Guide](https://github.com/Agamidae/CK3-OCR/wiki/Installation-Guide) for mod download links and installation steps.
 
-[Join the discord](https://discord.com/invite/86cyvpTR) to ask any questions.
+[Join the discord](https://discord.com/invite/VFaSmvAZbf) to ask any questions.
 
 Note, the mod itself is English. You can try to use the game in your own language, make sure to set NVDA's OCR language to it too.
 
